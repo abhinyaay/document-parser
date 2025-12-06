@@ -25,7 +25,7 @@ A privacy-focused, local document parser designed for the logistics/trucking ind
 
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/YOUR_USERNAME/document-parser.git
+    git clone https://github.com/abhinyaay/document-parser.git
     cd document-parser
     ```
 
