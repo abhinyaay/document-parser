@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Project specific
+input/*
+!input/.gitkeep
+output/
+!output/.gitkeep
+.DS_Store
